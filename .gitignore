@@ -1,0 +1,6 @@
+mlops_env/
+mlruns/
+__pycache__/
+*.pyc
+logs/
+model.pkl
